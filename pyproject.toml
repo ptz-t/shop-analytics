@@ -1,0 +1,7 @@
+[project]
+name = "shop-analytics"
+version = "0.1.0"
+description = "Shop analytics platform with dlt, DuckDB and dbt"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
